@@ -159,6 +159,7 @@
 ### Python Libraries
 
 - [aiortc](https://github.com/aiortc/aiortc) - WebRTC and ORTC implementation for Python using asyncio.
+- [baresip-python](https://github.com/daily-co/baresip-python) - Asyncio SIP client library for Python whose wheels contain baresip, so it needs no separate baresip install and no compiler.
 
 ### Erlang Libraries
 
