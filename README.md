@@ -133,6 +133,7 @@
 - [PeerJS](https://peerjs.com) - Data and media peer-to-peer connection API implemented over WebRTC.
 - [werift](https://github.com/shinyoshiaki/werift-webrtc) - TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
 - [Longpipe](https://longpipe.dev) - Real-time video effects for WebRTC streams in the browser: virtual background, background blur, face touch-up and auto-reframe.
+- [pcm-recorder-worklet](https://github.com/kinverylong-ai/pcm-recorder-worklet) - Browser AudioWorkletProcessor downsampling 48 kHz Float32 mic streams to 16 kHz Int16 PCM frames with an RMS barge-in gate.
 
 ### C/C++ Libraries
 
