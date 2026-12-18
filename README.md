@@ -132,6 +132,8 @@
 - [simple-peer](https://github.com/feross/simple-peer) - WebRTC wrapper for browser media streams and data channels.
 - [Peerix](https://github.com/meefik/peerix) - TypeScript WebRTC library for peer-to-peer media and data with pluggable signalling drivers.
 - [PeerJS](https://peerjs.com) - Data and media peer-to-peer connection API implemented over WebRTC.
+- [webrtc-recovery](https://github.com/AiLaoHuYu/webrtc-recovery) - Recovery ladder and frame watchdog for WebRTC viewers.
+- [Socio](https://github.com/Rolands-Laucis/Socio) - A WebSocket Real-Time Communication (RTC) API framework. Realtime Front-end, Back-end reactivity.
 - [werift](https://github.com/shinyoshiaki/werift-webrtc) - TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
 - [Longpipe](https://longpipe.dev) - Real-time video effects for WebRTC streams in the browser: virtual background, background blur, face touch-up and auto-reframe.
 
