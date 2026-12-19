@@ -205,6 +205,7 @@
 ### Erlang Libraries
 
 - [p1_stun](https://github.com/processone/stun) - Erlang STUN and TURN library used by ejabberd for NAT traversal and media relay.
+- [esip](https://github.com/processone/esip) - Erlang SIP stack with transport, parsing and transaction support.
 - [ersip](https://github.com/poroh/ersip) - Library comprising building blocks for SIP applications.
 - [Erlang/OTP Diameter](https://www.erlang.org/doc/apps/diameter/diameter.html) - Erlang/OTP application for implementing Diameter endpoints and proxies.
 
