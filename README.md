@@ -155,6 +155,7 @@
 
 ### PHP Libraries
 
+- [PAMI](https://packagist.org/packages/cristianovalenca/pami) - Composer package for sending Asterisk Manager Interface actions and consuming events in PHP.
 - [RTCKit/SIP](https://github.com/rtckit/php-sip) - SIP message parsing and rendering library for PHP.
 
 ### Python Libraries
