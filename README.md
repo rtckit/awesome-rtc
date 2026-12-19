@@ -150,6 +150,7 @@
 
 ### Go Libraries
 
+- [sipgo](https://github.com/emiago/sipgo) - Go SIP stack for building user agents, clients and servers.
 - [Pion](https://pion.ly) - Extensive software stack for WebRTC written in Go.
 - [go-diameter](https://github.com/fiorix/go-diameter) - RFC compliant Diameter protocol library.
 
