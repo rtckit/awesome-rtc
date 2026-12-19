@@ -136,6 +136,7 @@
 ### Billing
 
 - [MagnusBilling](https://github.com/magnussolution/magnusbilling) - Asterisk billing platform for prepaid and postpaid accounts, call rating and invoicing.
+- [ASTPP Community Edition](https://github.com/iNextrix/ASTPP/releases/tag/v6.2) - FreeSWITCH billing platform with prepaid and postpaid accounts, rate management and call rating.
 - [CGRateS](https://github.com/cgrates/cgrates) - Open source rating, charging and billing engine for telecom and ISP services.
 
 
