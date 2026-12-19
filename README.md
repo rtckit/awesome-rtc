@@ -112,6 +112,7 @@
 - [SIPp](https://github.com/SIPp/sipp) - Traffic generator and scenario-based test tool for the SIP protocol.
 - [webrtcperf](https://github.com/vpalmisano/webrtcperf) - Chromium-based WebRTC load and media quality testing for real applications.
 - [SIPVicious](https://github.com/EnableSecurity/sipvicious) - Suite of security tools that can be used to audit SIP based VoIP systems.
+- [Asterisk Test Suite](https://docs.asterisk.org/Test-Suite-Documentation/Running-the-Asterisk-Test-Suite/) - Integration suite for testing Asterisk calls, SIP behavior and media workflows.
 - [sipsak](https://github.com/nils-ohlmeier/sipsak) - SIP stress and diagnostics utility.
 - [sipexer](https://github.com/miconda/sipexer) - Modern and flexible SIP command line tool.
 - [natcheck](https://github.com/1mb-dev/natcheck) - NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
