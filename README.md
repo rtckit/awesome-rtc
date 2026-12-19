@@ -218,6 +218,7 @@
 - [dart-sip-ua](https://github.com/flutter-webrtc/dart-sip-ua) - Dart SIP user-agent stack with SIP over WebSocket and WebRTC media support.
 - [mediasfu_mediasoup_client](https://pub.dev/packages/mediasfu_mediasoup_client) - Flutter mediasoup client with Unified Plan, simulcast and data channels.
 - [Flutter WebRTC](https://github.com/flutter-webrtc/flutter-webrtc) - WebRTC bindings for Flutter applications on mobile, desktop and the web.
+- [Flutter CallKit Incoming](https://pub.dev/packages/flutter_callkit_incoming) - Flutter plugin for native incoming call notifications and call actions on iOS and Android.
 
 ### Media over QUIC
 
