@@ -95,6 +95,7 @@
 - [SIPp](https://github.com/SIPp/sipp) - Traffic generator and scenario-based test tool for the SIP protocol.
 - [SIPVicious](https://github.com/EnableSecurity/sipvicious) - Suite of security tools that can be used to audit SIP based VoIP systems.
 - [sipsak](https://github.com/nils-ohlmeier/sipsak) - SIP stress and diagnostics utility.
+- [netem](https://github.com/SRTLab/srt-cookbook/blob/master/docs/how-to-articles/using-netem-to-emulate-networks.md) - Linux network emulation guide for testing real-time streams under latency, jitter and loss.
 - [sipexer](https://github.com/miconda/sipexer) - Modern and flexible SIP command line tool.
 - [natcheck](https://github.com/1mb-dev/natcheck) - NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
 
