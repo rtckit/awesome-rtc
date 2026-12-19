@@ -168,6 +168,7 @@
 
 ### Rust Libraries
 
+- [rsipstack](https://github.com/restsend/rsipstack) - Rust SIP stack for transactions, dialogs, registrations and call applications.
 - [WebRTC.rs](https://github.com/webrtc-rs/webrtc) - Asynchronous WebRTC implementation in Rust with SDP, RTP, RTCP and SRTP support.
 
 ### Dart Libraries
