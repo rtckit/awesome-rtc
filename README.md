@@ -164,6 +164,7 @@
 
 ### Erlang Libraries
 
+- [esip](https://github.com/processone/esip) - Erlang SIP stack with transport, parsing and transaction support.
 - [ersip](https://github.com/poroh/ersip) - Library comprising building blocks for SIP applications.
 
 ### Rust Libraries
