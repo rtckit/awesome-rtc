@@ -67,6 +67,7 @@
 - [batonlabs/turn](https://github.com/batonlabs/turn) - STUN/TURN server written from scratch in Rust, with Prometheus metrics.
 - [coturn](https://github.com/coturn/coturn) - Fully featured TURN/STUN server supporting multiple platforms.
 - [eturnal](https://eturnal.net/) - Modern and scalable STUN/TURN server written in Erlang.
+- [turn-rs](https://github.com/mycrl/turn-rs/tree/v4.1.6) - Rust STUN and TURN server with container images and a load-testing tool.
 - [STUNner](https://github.com/l7mp/stunner) - Kubernetes-native STUN/TURN gateway for WebRTC media.
 - [STUNTMAN](https://github.com/jselbie/stunserver) - RFC compliant open source STUN implementation.
 
