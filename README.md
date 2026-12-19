@@ -214,6 +214,7 @@
 
 ### Dart Libraries
 
+- [LiveKit Flutter Client](https://pub.dev/packages/livekit_client) - Flutter client for publishing and subscribing to audio, video and data in LiveKit rooms.
 - [dart-sip-ua](https://github.com/flutter-webrtc/dart-sip-ua) - Dart SIP user-agent stack with SIP over WebSocket and WebRTC media support.
 - [Flutter WebRTC](https://github.com/flutter-webrtc/flutter-webrtc) - WebRTC bindings for Flutter applications on mobile, desktop and the web.
 
