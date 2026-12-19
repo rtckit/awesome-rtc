@@ -165,6 +165,7 @@
 ### Erlang Libraries
 
 - [ersip](https://github.com/poroh/ersip) - Library comprising building blocks for SIP applications.
+- [Erlang/OTP Diameter](https://www.erlang.org/doc/apps/diameter/diameter.html) - Erlang/OTP application for implementing Diameter endpoints and proxies.
 
 ### Rust Libraries
 
