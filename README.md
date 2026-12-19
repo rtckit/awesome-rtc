@@ -130,6 +130,7 @@
 - [drachtio](https://drachtio.org) - Node.js SIP server framework.
 - [adapter.js](https://github.com/webrtcHacks/adapter) - JavaScript shim for abstracting WebRTC spec changes and inconsistencies.
 - [JsSIP](https://jssip.net/) - Open source JavaScript SIP library with WebRTC media support.
+- [node-datachannel](https://github.com/murat-dogan/node-datachannel) - Node.js bindings for libdatachannel with WebRTC media, data channels and WebSockets.
 - [simple-peer](https://github.com/feross/simple-peer) - WebRTC wrapper for browser media streams and data channels.
 - [Peerix](https://github.com/meefik/peerix) - TypeScript WebRTC library for peer-to-peer media and data with pluggable signalling drivers.
 - [PeerJS](https://peerjs.com) - Data and media peer-to-peer connection API implemented over WebRTC.
