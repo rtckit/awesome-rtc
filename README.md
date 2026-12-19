@@ -39,6 +39,7 @@
 
 - [FreeSWITCH](https://github.com/signalwire/freeswitch) - Open source communications server for voice, video, messaging and conferencing.
 - [Asterisk](https://www.asterisk.org/) - PBX framework supporting multiple protocols and platforms.
+- [RustPBX](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
 
 ### SIP Servers
 
