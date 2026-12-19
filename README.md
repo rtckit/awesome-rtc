@@ -169,6 +169,7 @@
 ### Rust Libraries
 
 - [WebRTC.rs](https://github.com/webrtc-rs/webrtc) - Asynchronous WebRTC implementation in Rust with SDP, RTP, RTCP and SRTP support.
+- [RTCI](https://github.com/Brainwires/rtci) - Sans-I/O Rust WebRTC engine with optional runtime adapters and browser interoperability tests.
 
 ### Dart Libraries
 
