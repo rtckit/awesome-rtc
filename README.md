@@ -155,6 +155,7 @@
 
 ### PHP Libraries
 
+- [PHPAGI](https://packagist.org/packages/radiusone/phpagi) - PHP library for writing Asterisk Gateway Interface dialplan applications.
 - [RTCKit/SIP](https://github.com/rtckit/php-sip) - SIP message parsing and rendering library for PHP.
 
 ### Python Libraries
