@@ -216,6 +216,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 
 - [Awesome RTC Hacking](https://github.com/EnableSecurity/awesome-rtc-hacking) - Real Time Communications hacking and penetration testing resources.
 - [Awesome 5G](https://github.com/calee0219/awesome-5g) - 5G frameworks, libraries, software and resources.
+- [Awesome Pion](https://github.com/pion/awesome-pion) - Curated index of Pion applications, examples and WebRTC developer resources.
 - [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) - Research resources in the 3G/4G/5G Cellular security space.
 - [Awesome Telco](https://github.com/ravens/awesome-telco) - Telco resources and projects.
 - [Awesome Asterisk](https://github.com/ictinnovations/awesome-asterisk) - Asterisk tooling: ARI, AMI and AGI libraries, call audio streaming, voice AI and testing.
