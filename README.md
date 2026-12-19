@@ -143,6 +143,7 @@
 - [eXosip](http://savannah.nongnu.org/projects/exosip) - eXtended osip is a mature C library for abstracting the SIP protocol.
 - [libdatachannel](https://github.com/paullouisageneau/libdatachannel) - Standalone C/C++ library for WebRTC data channels, media transport and WebSockets.
 - [icey](https://github.com/auscaster/icey) - C++20 media toolkit combining WebRTC, FFmpeg, asynchronous networking and signalling.
+- [libnice](https://libnice.freedesktop.org/) - GLib library for ICE connectivity checks and STUN and TURN integration.
 - [libSRTP](https://github.com/cisco/libsrtp) - Secure Real-time Transport Protocol (SRTP) library for C.
 - [usrsctp](https://github.com/sctplab/usrsctp) - Portable Stream Control Transmission Protocol (SCTP) user-land stack.
 - [Sofia-SIP](https://github.com/freeswitch/sofia-sip) - Open source SIP library used by FreeSWITCH.
