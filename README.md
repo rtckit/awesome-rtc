@@ -156,6 +156,7 @@
 ### PHP Libraries
 
 - [RTCKit/SIP](https://github.com/rtckit/php-sip) - SIP message parsing and rendering library for PHP.
+- [apntalk/esl-core](https://packagist.org/packages/apntalk/esl-core) - PHP library for parsing and serializing FreeSWITCH Event Socket commands, replies and events.
 
 ### Python Libraries
 
