@@ -159,6 +159,7 @@
 
 ### Python Libraries
 
+- [Genesis](https://otoru.github.io/Genesis/) - Asyncio FreeSWITCH Event Socket library with inbound clients and outbound call controllers.
 - [aiortc](https://github.com/aiortc/aiortc) - WebRTC and ORTC implementation for Python using asyncio.
 - [baresip-python](https://github.com/daily-co/baresip-python) - Asyncio SIP client library for Python whose wheels contain baresip, so it needs no separate baresip install and no compiler.
 
