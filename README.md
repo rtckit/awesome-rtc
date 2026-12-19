@@ -249,6 +249,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 
 - [Asterisk Community](https://community.asterisk.org/latest) - Public Asterisk forum for dialplan, PJSIP, media and deployment questions.
 - [FreeSWITCH Community](https://signalwire.community) - Discord community for FreeSWITCH and SignalWire users and developers.
+- [Kamailio sr-users](https://kamailio.org/mailman3/hyperkitty/list/sr-users%40lists.kamailio.org/) - Public Kamailio user mailing list and searchable archives.
 - [discuss-webrtc](https://groups.google.com/g/discuss-webrtc) - Developer discussion group for WebRTC APIs, implementations and interoperability.
 
 
