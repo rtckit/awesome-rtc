@@ -275,6 +275,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 - [Awesome Pion](https://github.com/pion/awesome-pion) - Curated index of Pion applications, examples and WebRTC developer resources.
 - [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) - Research resources in the 3G/4G/5G Cellular security space.
 - [Awesome Telco](https://github.com/ravens/awesome-telco) - Telco resources and projects.
+- [Awesome HEP](https://github.com/sipcapture/awesome-hep) - Index of HEP capture agents, collectors and SIP and RTCP integrations.
 - [Awesome Asterisk](https://github.com/ictinnovations/awesome-asterisk) - Asterisk tooling: ARI, AMI and AGI libraries, call audio streaming, voice AI and testing.
 - [Awesome FreeSWITCH](https://github.com/ictinnovations/awesome-freeswitch) - FreeSWITCH tooling: Event Socket libraries, call audio streaming, distributions and monitoring.
 - [SIP Resources](https://github.com/miconda/sip-resources) - Useful SIP resources curated by Kamailio's head developer.
