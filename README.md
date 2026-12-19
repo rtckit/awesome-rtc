@@ -114,6 +114,7 @@
 ### Billing
 
 - [CGRateS](https://github.com/cgrates/cgrates) - Open source rating, charging and billing engine for telecom and ISP services.
+- [Sipwise C5 Community Edition](https://www.sipwise.com/spce) - Open-source SIP platform with call rating, billing profiles and call detail record exports.
 
 
 ## Developer Resources
