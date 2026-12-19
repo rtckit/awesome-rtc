@@ -168,6 +168,7 @@
 
 ### Rust Libraries
 
+- [str0m](https://github.com/algesten/str0m) - Sans-I/O Rust WebRTC library with RTP and media-frame APIs.
 - [WebRTC.rs](https://github.com/webrtc-rs/webrtc) - Asynchronous WebRTC implementation in Rust with SDP, RTP, RTCP and SRTP support.
 
 ### Dart Libraries
