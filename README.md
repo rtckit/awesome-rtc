@@ -165,6 +165,7 @@
 ### Erlang Libraries
 
 - [ersip](https://github.com/poroh/ersip) - Library comprising building blocks for SIP applications.
+- [eradius](https://github.com/travelping/eradius) - Erlang RADIUS client, server and proxy library for authentication and accounting.
 
 ### Rust Libraries
 
