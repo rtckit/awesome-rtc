@@ -192,6 +192,7 @@
 - [PHPAGI](https://packagist.org/packages/radiusone/phpagi) - PHP library for writing Asterisk Gateway Interface dialplan applications.
 - [RTCKit/SIP](https://github.com/rtckit/php-sip) - SIP message parsing and rendering library for PHP.
 - [PHP RTC RTP](https://packagist.org/packages/danog/php-rtc-rtp) - PHP library for RTP packet processing and media transport with Amp v3.
+- [apntalk/esl-core](https://packagist.org/packages/apntalk/esl-core) - PHP library for parsing and serializing FreeSWITCH Event Socket commands, replies and events.
 
 ### Python Libraries
 
