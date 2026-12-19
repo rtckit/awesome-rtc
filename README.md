@@ -191,6 +191,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 
 - [BlogGeekMe](https://bloggeek.me/blog) - Blog by Tsahi Levent-Levi with a strong focus on WebRTC.
 - [WebRTC For Developers](https://www.webrtc-developers.com/) - Articles, examples and tools for WebRTC application developers.
+- [OpenSIPS Blog](https://blog.opensips.org/) - Technical articles on SIP routing, OpenSIPS modules and VoIP operations.
 - [WebRTCHacks](https://webrtchacks.com) - WebRTC blog by independent technologists.
 
 
