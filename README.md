@@ -114,6 +114,7 @@
 ### Billing
 
 - [CGRateS](https://github.com/cgrates/cgrates) - Open source rating, charging and billing engine for telecom and ISP services.
+- [FreeSWITCH mod_nibblebill](https://developer.signalwire.com/freeswitch/module-reference/applications/mod_nibblebill/) - FreeSWITCH module that deducts prepaid balances during active calls.
 
 
 ## Developer Resources
