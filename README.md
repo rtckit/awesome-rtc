@@ -151,6 +151,7 @@
 ### Go Libraries
 
 - [Pion](https://pion.ly) - Extensive software stack for WebRTC written in Go.
+- [Diago](https://github.com/emiago/diago) - Go library for answering SIP calls and handling RTP media, playback and DTMF.
 - [go-diameter](https://github.com/fiorix/go-diameter) - RFC compliant Diameter protocol library.
 
 ### PHP Libraries
