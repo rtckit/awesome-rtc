@@ -53,6 +53,7 @@
 - [OpenSIPS SBC Community Edition](https://github.com/OpenSIPS/opensips-sbc-ce) - Containerized OpenSIPS session border controller with web configuration and an RTP relay.
 - [Flexisip](https://github.com/BelledonneCommunications/flexisip) - SIP server suite comprising proxy, presence and group chat functions.
 - [FreeSBC](https://github.com/rasonyang/freesbc) - Open source SIP/WebRTC edge proxy with an embedded RTP relay for FreeSWITCH and Asterisk.
+- [Diagox](https://github.com/emiago/diagox) - SIP back-to-back user agent and media ingress for connecting PBXs, trunks and WebRTC clients.
 - [P-KISS-SBC](https://github.com/mwolff44/pk-sbc) - Kamailio and rtpengine-based session border controller for connecting SIP trunks and PBXs.
 
 ### Media Servers
