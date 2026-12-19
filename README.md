@@ -208,6 +208,7 @@
 - [esip](https://github.com/processone/esip) - Erlang SIP stack with transport, parsing and transaction support.
 - [ersip](https://github.com/poroh/ersip) - Library comprising building blocks for SIP applications.
 - [Erlang/OTP Diameter](https://www.erlang.org/doc/apps/diameter/diameter.html) - Erlang/OTP application for implementing Diameter endpoints and proxies.
+- [eradius](https://github.com/travelping/eradius) - Erlang RADIUS client, server and proxy library for authentication and accounting.
 
 ### Rust Libraries
 
