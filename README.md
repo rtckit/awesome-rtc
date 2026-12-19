@@ -78,6 +78,7 @@
 - [eturnal](https://eturnal.net/) - Modern and scalable STUN/TURN server written in Erlang.
 - [turn-rs](https://github.com/mycrl/turn-rs/tree/v4.1.6) - Rust STUN and TURN server with container images and a load-testing tool.
 - [STUNner](https://github.com/l7mp/stunner) - Kubernetes-native STUN/TURN gateway for WebRTC media.
+- [Violet](https://github.com/paullouisageneau/violet) - Lightweight C STUN and TURN server packaged for Docker and Arch Linux.
 - [STUNTMAN](https://github.com/jselbie/stunserver) - RFC compliant open source STUN implementation.
 
 
