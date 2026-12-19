@@ -44,6 +44,7 @@
 
 - [Kamailio](https://www.kamailio.org/w/) - Open source SIP server for routing, registration, presence and large-scale deployments.
 - [OpenSIPS](https://opensips.org/) - Open source SIP proxy and application server for VoIP platforms.
+- [repro](https://github.com/resiprocate/resiprocate/wiki/About-Repro) - SIP proxy and registrar from the reSIProcate project.
 - [Routr](https://routr.io) - Cloud-native SIP proxy, registrar and location service.
 - [Sippy B2BUA](https://github.com/sippy/b2bua) - Back-to-back user agent server written in Python.
 - [Flexisip](https://github.com/BelledonneCommunications/flexisip) - SIP server suite comprising proxy, presence and group chat functions.
