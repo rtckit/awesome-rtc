@@ -220,6 +220,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 - [Awesome Telco](https://github.com/ravens/awesome-telco) - Telco resources and projects.
 - [Awesome Asterisk](https://github.com/ictinnovations/awesome-asterisk) - Asterisk tooling: ARI, AMI and AGI libraries, call audio streaming, voice AI and testing.
 - [Awesome FreeSWITCH](https://github.com/ictinnovations/awesome-freeswitch) - FreeSWITCH tooling: Event Socket libraries, call audio streaming, distributions and monitoring.
+- [MoQ Interop](https://github.com/moq-wg/moq-transport/wiki/Interop) - Media over QUIC interoperability index with implementations and interop event links.
 - [SIP Resources](https://github.com/miconda/sip-resources) - Useful SIP resources curated by Kamailio's head developer.
 
 
