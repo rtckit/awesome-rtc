@@ -263,6 +263,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 - [CommCon](https://commcon.xyz/) - RTC and open-media community events with a technical talk archive.
 - [OpenSIPS Summit](https://www.opensips.org/Community/Summits) - OpenSIPS community conferences with technical presentations and proceedings.
 - [FOSDEM](https://fosdem.org) - Free event for software developers, with a RTC component, held every year in Europe.
+- [IEEE RTC Conference & Expo](https://rtc-conference.com/2026/recordings) - Technical talks and slides from the IEEE and Illinois Tech Real-Time Communications Conference.
 - [JanusCon](https://www.januscon.it/2024/) - Conference proceedings and technical talks for Janus and WebRTC developers.
 - [TADHack](https://blog.tadhack.com/) - Telecom application hackathons, demos and event announcements.
 
