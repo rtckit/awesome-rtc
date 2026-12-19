@@ -202,6 +202,7 @@
 
 ### Erlang Libraries
 
+- [p1_stun](https://github.com/processone/stun) - Erlang STUN and TURN library used by ejabberd for NAT traversal and media relay.
 - [ersip](https://github.com/poroh/ersip) - Library comprising building blocks for SIP applications.
 
 ### Rust Libraries
