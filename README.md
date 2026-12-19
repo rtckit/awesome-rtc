@@ -184,6 +184,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 - [moqtail](https://github.com/moqtail/moqtail) - Rust and TypeScript Media over QUIC Transport libraries with a relay and example clients.
 - [moxygen](https://github.com/facebookexperimental/moxygen) - C++ Media over QUIC Transport library with a relay, sample applications and interoperability tools.
 - [libquicr](https://github.com/Quicr/libquicr) - C++ Media over QUIC Transport library with publish, subscribe, capture and replay tools.
+- [GStreamer RTP over QUIC](https://gstreamer.freedesktop.org/documentation/quinn/index.html) - GStreamer elements for sending and receiving RTP streams over QUIC.
 - [imquic](https://github.com/meetecho/imquic) - Experimental C library for QUIC and WebTransport with RTP over QUIC and Media over QUIC Transport support.
 
 
