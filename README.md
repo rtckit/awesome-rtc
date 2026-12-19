@@ -259,6 +259,7 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 - [ClueCon](https://www.cluecon.com/) - Conference for communications and voice AI developers.
 - [Kamailio World](https://www.kamailio.org/w/category/kamailio-world/) - Conference announcements and technical sessions covering Kamailio and open source RTC systems.
 - [AstriCon](https://www.asterisk.org/astricon/) - Conference for Asterisk and FreePBX developers and users.
+- [RTC.ON](https://rtcon.swmansion.com/) - Conference on real-time audio, video and streaming with public technical talk recordings.
 - [CommCon](https://commcon.xyz/) - RTC and open-media community events with a technical talk archive.
 - [OpenSIPS Summit](https://www.opensips.org/Community/Summits) - OpenSIPS community conferences with technical presentations and proceedings.
 - [FOSDEM](https://fosdem.org) - Free event for software developers, with a RTC component, held every year in Europe.
