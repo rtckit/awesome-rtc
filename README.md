@@ -41,6 +41,7 @@
 - [FreeSWITCH](https://github.com/signalwire/freeswitch) - Open source communications server for voice, video, messaging and conferencing.
 - [NethVoice](https://github.com/nethesis/ns8-nethvoice) - Asterisk-based PBX for NethServer 8 with web administration and call routing.
 - [Asterisk](https://www.asterisk.org/) - PBX framework supporting multiple protocols and platforms.
+- [RustPBX](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
 
 ### SIP Servers
 
