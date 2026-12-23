@@ -161,6 +161,7 @@
 - [JsSIP](https://jssip.net/) - Open source JavaScript SIP library with WebRTC media support.
 - [node-datachannel](https://github.com/murat-dogan/node-datachannel) - Node.js bindings for libdatachannel with WebRTC media, data channels and WebSockets.
 - [simple-peer](https://github.com/feross/simple-peer) - WebRTC wrapper for browser media streams and data channels.
+- [webrtc-recovery](https://github.com/AiLaoHuYu/webrtc-recovery) - Recovery ladder and frame watchdog for WebRTC viewers.
 - [Peerix](https://github.com/meefik/peerix) - TypeScript WebRTC library for peer-to-peer media and data with pluggable signalling drivers.
 - [PeerJS](https://peerjs.com) - Data and media peer-to-peer connection API implemented over WebRTC.
 - [Trystero](https://github.com/dmotz/trystero) - Browser WebRTC library for peer-to-peer rooms, media and data with interchangeable signaling strategies.
