@@ -120,6 +120,7 @@
 - [sipexer](https://github.com/miconda/sipexer) - Modern and flexible SIP command line tool.
 - [LiveKit CLI load testing](https://docs.livekit.io/reference/developer-tools/livekit-cli/perf/) - Command-line load testing for LiveKit rooms with configurable publishers and subscribers.
 - [natcheck](https://github.com/1mb-dev/natcheck) - NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
+- [turn-doctor](https://github.com/AiLaoHuYu/turn-doctor) - Browser-based TURN relay diagnostic that tests reachability and credentials.
 - [WebRTC Web Platform Tests](https://wpt.fyi/results/webrtc) - Cross-browser test results and cases for WebRTC APIs.
 
 ### Web/API Interfaces
