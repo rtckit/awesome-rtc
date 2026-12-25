@@ -166,6 +166,7 @@
 - [Trystero](https://github.com/dmotz/trystero) - Browser WebRTC library for peer-to-peer rooms, media and data with interchangeable signaling strategies.
 - [werift](https://github.com/shinyoshiaki/werift-webrtc) - TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
 - [Longpipe](https://longpipe.dev) - Real-time video effects for WebRTC streams in the browser: virtual background, background blur, face touch-up and auto-reframe.
+- [pbx-g711-wav](https://github.com/Siim/pbx-g711-wav) - TypeScript library that writes mono 8 kHz G.711 A-law, mu-law and PCM16 WAV prompts for Asterisk, FreePBX, 3CX and other phone systems.
 
 ### C/C++ Libraries
 
