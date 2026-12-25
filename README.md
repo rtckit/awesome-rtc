@@ -121,6 +121,7 @@
 - [LiveKit CLI load testing](https://docs.livekit.io/reference/developer-tools/livekit-cli/perf/) - Command-line load testing for LiveKit rooms with configurable publishers and subscribers.
 - [natcheck](https://github.com/1mb-dev/natcheck) - NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
 - [WebRTC Web Platform Tests](https://wpt.fyi/results/webrtc) - Cross-browser test results and cases for WebRTC APIs.
+- [YAMS Client](https://github.com/Leonezz/media-server/blob/master/README.md#yams-client) - Command-line tool for publishing WHIP test streams and checking codecs, frame counts and time to first media frame over WHEP.
 
 ### Web/API Interfaces
 
