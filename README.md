@@ -58,7 +58,7 @@
 
 ### Media Servers
 
-- [Janus](https://janus.conf.meetecho.com) - Lightweight open source, general purpose, WebRTC gateway.
+- [Janus](https://github.com/meetecho/janus-gateway) - Lightweight open source, general purpose, WebRTC gateway.
 - [LiveKit](https://github.com/livekit/livekit) - Open source WebRTC server and SDK ecosystem for real-time audio, video and data.
 - [RTPProxy](https://www.rtpproxy.org) - General purpose high performance RTP proxy.
 - [rtpengine](https://github.com/sipwise/rtpengine) - RTP and UDP based media traffic proxy, usable as a kernel module.
