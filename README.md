@@ -128,7 +128,7 @@
 
 - [Eqivo](https://eqivo.org) - Open source programmable-voice/telephony API platform.
 - [Kazoo](https://github.com/2600hz/kazoo/tree/4.3) - Legacy open source VoIP API platform built on FreeSWITCH and Kamailio, available in the public 4.3 branch.
-- [FusionPBX](https://www.fusionpbx.com) - Multitenant system built on top of FreeSWITCH.
+- [FusionPBX](https://github.com/fusionpbx/fusionpbx) - Multitenant system built on top of FreeSWITCH.
 - [FreePBX](https://www.freepbx.org) - Web Manager for Asterisk.
 - [Fonoster](https://github.com/fonoster/fonoster) - Open source platform for programmable voice and voice AI applications.
 - [Wazo](https://wazo-platform.org) - VoIP API platform built on top of Asterisk, Kamailio and RTPEngine.
