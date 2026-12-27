@@ -91,6 +91,7 @@
 - [webrtc-sip-softphone](https://github.com/AhmedElbashier/webrtc-sip-softphone) - Browser SIP softphone (JsSIP over WebSocket, WebRTC audio, DTMF and live stats) with a docker-compose Kamailio and FreeSWITCH lab for echo, IVR and phone-to-phone tests.
 - [Jami](https://docs.jami.net/en_US/user/sip-account.html) - Cross-platform calling and messaging client with configurable SIP accounts.
 - [baresip](https://github.com/baresip/baresip) - Modular SIP user agent with command-line controls, audio/video calls and pluggable media modules.
+- [Cohavora](https://github.com/a980374208/Cohavora) - Native C++20/Qt cross-platform video conferencing client for LiveKit with hardware-accelerated pipelines, E2EE, and built-in AI collaboration.
 
 
 ## Operations
