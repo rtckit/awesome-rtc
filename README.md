@@ -155,6 +155,7 @@
 - [MDN WebRTC Perfect Negotiation](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Perfect_negotiation) - WebRTC guide and example for handling simultaneous offers with the perfect negotiation pattern.
 - [WebRTC Samples](https://webrtc.github.io/samples) - Collection of samples demonstrating various parts of the WebRTC APIs.
 - [WebRTC for the Curious](https://webrtcforthecurious.com/) - Open book explaining WebRTC protocols, architecture and practical debugging.
+- [WebRTC feedback across a MediaMTX adapter](https://github.com/rstreamlabs/rstream-examples/blob/c10c237b989a3614505c287a213c4f0ab6e0248a/webrtc-video/distributor/docs/002-lifecycle.md) - Follow a keyframe request back to the source and see how the adapter handles retransmissions and congestion feedback on each connection.
 
 ### JavaScript Libraries
 
