@@ -58,7 +58,7 @@
 
 ### Media Servers
 
-- [Janus](https://janus.conf.meetecho.com) - Lightweight open source, general purpose, WebRTC gateway.
+- [Janus](https://github.com/meetecho/janus-gateway) - Lightweight open source, general purpose, WebRTC gateway.
 - [LiveKit](https://github.com/livekit/livekit) - Open source WebRTC server and SDK ecosystem for real-time audio, video and data.
 - [RTPProxy](https://www.rtpproxy.org) - General purpose high performance RTP proxy.
 - [rtpengine](https://github.com/sipwise/rtpengine) - RTP and UDP based media traffic proxy, usable as a kernel module.
@@ -91,6 +91,7 @@
 - [webrtc-sip-softphone](https://github.com/AhmedElbashier/webrtc-sip-softphone) - Browser SIP softphone (JsSIP over WebSocket, WebRTC audio, DTMF and live stats) with a docker-compose Kamailio and FreeSWITCH lab for echo, IVR and phone-to-phone tests.
 - [Jami](https://docs.jami.net/en_US/user/sip-account.html) - Cross-platform calling and messaging client with configurable SIP accounts.
 - [baresip](https://github.com/baresip/baresip) - Modular SIP user agent with command-line controls, audio/video calls and pluggable media modules.
+- [Cohavora](https://github.com/a980374208/Cohavora) - Native video conferencing client for LiveKit with direct guest access.
 
 
 ## Operations
@@ -108,6 +109,7 @@
 - [Firefox about:webrtc](https://source.firefox.dev/docs/contributing/debugging/debugging_webrtc_calls.html) - Firefox inspection page for peer connections, ICE state and WebRTC call statistics.
 - [SIP3 Community Edition](https://sip3.io/docs/InstallationGuide.html) - Open source SIP/RTP capture, analysis and monitoring components with community deployment tooling.
 - [YAMS Analyzer](https://github.com/Leonezz/media-server) - Desktop tool for inspecting frame timestamps and codec headers in RTSP and Media over QUIC streams.
+- [CUBE SIP Debug Analyzer](https://iptbuzz.github.io/cube-sip-debug-analyzer/) - Browser tool that turns Cisco CUBE SIP debug output into a call ladder and shows which side ended the call.
 
 ### Testing
 
@@ -121,12 +123,13 @@
 - [LiveKit CLI load testing](https://docs.livekit.io/reference/developer-tools/livekit-cli/perf/) - Command-line load testing for LiveKit rooms with configurable publishers and subscribers.
 - [natcheck](https://github.com/1mb-dev/natcheck) - NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
 - [WebRTC Web Platform Tests](https://wpt.fyi/results/webrtc) - Cross-browser test results and cases for WebRTC APIs.
+- [YAMS Client](https://github.com/Leonezz/media-server/blob/master/README.md#yams-client) - Command-line tool for publishing WHIP test streams and checking codecs, frame counts and time to first media frame over WHEP.
 
 ### Web/API Interfaces
 
 - [Eqivo](https://eqivo.org) - Open source programmable-voice/telephony API platform.
 - [Kazoo](https://github.com/2600hz/kazoo/tree/4.3) - Legacy open source VoIP API platform built on FreeSWITCH and Kamailio, available in the public 4.3 branch.
-- [FusionPBX](https://www.fusionpbx.com) - Multitenant system built on top of FreeSWITCH.
+- [FusionPBX](https://github.com/fusionpbx/fusionpbx) - Multitenant system built on top of FreeSWITCH.
 - [FreePBX](https://www.freepbx.org) - Web Manager for Asterisk.
 - [Fonoster](https://github.com/fonoster/fonoster) - Open source platform for programmable voice and voice AI applications.
 - [Wazo](https://wazo-platform.org) - VoIP API platform built on top of Asterisk, Kamailio and RTPEngine.
@@ -153,6 +156,7 @@
 - [MDN WebRTC Perfect Negotiation](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Perfect_negotiation) - WebRTC guide and example for handling simultaneous offers with the perfect negotiation pattern.
 - [WebRTC Samples](https://webrtc.github.io/samples) - Collection of samples demonstrating various parts of the WebRTC APIs.
 - [WebRTC for the Curious](https://webrtcforthecurious.com/) - Open book explaining WebRTC protocols, architecture and practical debugging.
+- [WebRTC feedback across a MediaMTX adapter](https://github.com/rstreamlabs/rstream-examples/blob/c10c237b989a3614505c287a213c4f0ab6e0248a/webrtc-video/distributor/docs/002-lifecycle.md) - Follow a keyframe request back to the source and see how the adapter handles retransmissions and congestion feedback on each connection.
 
 ### JavaScript Libraries
 
@@ -160,13 +164,14 @@
 - [adapter.js](https://github.com/webrtcHacks/adapter) - JavaScript shim for abstracting WebRTC spec changes and inconsistencies.
 - [JsSIP](https://jssip.net/) - Open source JavaScript SIP library with WebRTC media support.
 - [node-datachannel](https://github.com/murat-dogan/node-datachannel) - Node.js bindings for libdatachannel with WebRTC media, data channels and WebSockets.
-- [simple-peer](https://github.com/feross/simple-peer) - WebRTC wrapper for browser media streams and data channels.
-- [webrtc-recovery](https://github.com/AiLaoHuYu/webrtc-recovery) - Recovery ladder and frame watchdog for WebRTC viewers.
+- [simple-peer](https://github.com/feross/simple-peer)
+- [webrtc-recovery](https://github.com/AiLaoHuYu/webrtc-recovery) - Recovery ladder and frame watchdog for WebRTC viewers. - WebRTC wrapper for browser media streams and data channels.
 - [Peerix](https://github.com/meefik/peerix) - TypeScript WebRTC library for peer-to-peer media and data with pluggable signalling drivers.
 - [PeerJS](https://peerjs.com) - Data and media peer-to-peer connection API implemented over WebRTC.
 - [Trystero](https://github.com/dmotz/trystero) - Browser WebRTC library for peer-to-peer rooms, media and data with interchangeable signaling strategies.
 - [werift](https://github.com/shinyoshiaki/werift-webrtc) - TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
 - [Longpipe](https://longpipe.dev) - Real-time video effects for WebRTC streams in the browser: virtual background, background blur, face touch-up and auto-reframe.
+- [pbx-g711-wav](https://github.com/Siim/pbx-g711-wav) - TypeScript library that writes mono 8 kHz G.711 A-law, mu-law and PCM16 WAV prompts for Asterisk, FreePBX, 3CX and other phone systems.
 
 ### C/C++ Libraries
 
