@@ -110,6 +110,7 @@
 - [SIP3 Community Edition](https://sip3.io/docs/InstallationGuide.html) - Open source SIP/RTP capture, analysis and monitoring components with community deployment tooling.
 - [YAMS Analyzer](https://github.com/Leonezz/media-server) - Desktop tool for inspecting frame timestamps and codec headers in RTSP and Media over QUIC streams.
 - [CUBE SIP Debug Analyzer](https://iptbuzz.github.io/cube-sip-debug-analyzer/) - Browser tool that turns Cisco CUBE SIP debug output into a call ladder and shows which side ended the call.
+- [velma-synthetic-voice-call-screening](https://github.com/modulate-ai/velma-synthetic-voice-call-screening) - Python reference app that screens calls over Twilio Media Streams for AI-generated and cloned voices with Modulate's Velma detection.
 
 ### Testing
 
