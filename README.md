@@ -92,6 +92,7 @@
 - [Jami](https://docs.jami.net/en_US/user/sip-account.html) - Cross-platform calling and messaging client with configurable SIP accounts.
 - [baresip](https://github.com/baresip/baresip) - Modular SIP user agent with command-line controls, audio/video calls and pluggable media modules.
 - [Cohavora](https://github.com/a980374208/Cohavora) - Native video conferencing client for LiveKit with direct guest access.
+- [MicDrop](https://github.com/maskarauder/MicDrop) - Android and iOS clients for two-way audio with a desktop host using WebRTC and Opus.
 
 
 ## Operations
