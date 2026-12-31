@@ -42,6 +42,7 @@
 - [NethVoice](https://github.com/nethesis/ns8-nethvoice) - Asterisk-based PBX for NethServer 8 with web administration and call routing.
 - [Asterisk](https://www.asterisk.org/) - PBX framework supporting multiple protocols and platforms.
 - [RustPBX](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
+- [Open Translate Meet](https://github.com/emreocell/Open-Translate-Meet) - Self-hosted WebRTC video meeting server with a live AI interpreter.
 
 ### SIP Servers
 
